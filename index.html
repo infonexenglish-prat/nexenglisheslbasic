@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexEnglish - ESL Basic</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="auth-screen" class="auth-container">
+        
+        <div id="register-box" class="auth-box">
+            <h1>NexEnglish</h1>
+            <p>Create Student Account</p>
+            <input type="text" id="reg-username" placeholder="Create Student ID">
+            <input type="password" id="reg-password" placeholder="Create Password">
+            <button onclick="registerUser()">Register</button>
+            <p class="switch-text">Already registered? <span onclick="showLogin()">Login here</span></p>
+        </div>
+
+        <div id="login-box" class="auth-box" style="display: none;">
+            <h1>NexEnglish</h1>
+            <p>Student Login</p>
+            <input type="text" id="login-username" placeholder="Student ID">
+            <input type="password" id="login-password" placeholder="Password">
+            <button onclick="loginUser()">Login</button>
+            <p id="error-msg" class="error-text"></p>
+            <p class="switch-text">New student? <span onclick="showRegister()">Register here</span></p>
+        </div>
+    </div>
+
+    <div id="dashboard" class="main-content" style="display: none;">
+        <header>
+            <nav>
+                <span class="logo">NexEnglish <span>ESL Basic</span></span>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </nav>
+        </header>
+
+        <section class="welcome-banner">
+            <h2>Welcome, <span id="display-name">Student</span>!</h2>
+            <p>Your ESL Basic practice materials are organized below.</p>
+        </section>
+
+        <h3 class="section-title">Exam Library (Interactive)</h3>
+        <div class="card-grid">
+            <div class="card">
+                <div class="badge">Grammar</div>
+                <h4>Unit 1: Present Simple</h4>
+                <p>Google Form Assessment</p>
+                <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn">Start Test</a>
+            </div>
+            <div class="card">
+                <div class="badge">Vocabulary</div>
+                <h4>Unit 2: Daily Life</h4>
+                <p>Google Form Assessment</p>
+                <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn">Start Test</a>
+            </div>
+        </div>
+
+        <h3 class="section-title">Resource Vault (PDF Downloads)</h3>
+        <div class="card-grid">
+            <div class="card pdf-card">
+                <h4>Basic Grammar Guide</h4>
+                <p>Instructional PDF</p>
+                <a href="YOUR_PDF_LINK" class="btn secondary">Download PDF</a>
+            </div>
+            <div class="card pdf-card">
+                <h4>Practice Sheet #1</h4>
+                <p>Assessment Paper</p>
+                <a href="YOUR_PDF_LINK" class="btn secondary">Download PDF</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
